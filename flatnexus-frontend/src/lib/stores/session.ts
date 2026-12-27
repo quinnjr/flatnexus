@@ -7,7 +7,7 @@
  * protection.
  */
 
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { derived, writable } from 'svelte/store';
 
 const STORAGE_KEY = 'flatnexus.session';

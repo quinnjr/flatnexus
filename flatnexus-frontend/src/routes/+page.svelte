@@ -22,7 +22,7 @@
     clearTimeout(debounce);
     debounce = setTimeout(() => {
       const query = search ? `?search=${encodeURIComponent(search)}` : '';
-      goto(`/${query}`, { keepFocus: true, replaceState: true, noScroll: true });
+      goto(`/${query}`, { replace: true, reset: false });
     }, 250);
   }
 </script>

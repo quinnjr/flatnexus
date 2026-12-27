@@ -7,7 +7,7 @@
  * described under another.
  */
 
-import { PUBLIC_SITE_URL } from '$env/static/public';
+import { PUBLIC_SITE_URL } from '$app/env/public';
 
 /** Origin this frontend is served from. */
 export const SITE_ORIGIN = (PUBLIC_SITE_URL || 'http://localhost:5173').replace(/\/$/, '');

@@ -12,7 +12,7 @@
  * so wording changes on the server never break a UI check.
  */
 
-import { PUBLIC_API_URL } from '$env/static/public';
+import { PUBLIC_API_URL } from '$app/env/public';
 import { session, signOut } from '$lib/stores/session';
 import { get } from 'svelte/store';
 
